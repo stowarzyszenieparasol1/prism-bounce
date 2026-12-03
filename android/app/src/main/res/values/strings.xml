@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prism Bounce</string>
+
+    <string name="title_app">PRISM BOUNCE</string>
+    <string name="splash_tagline">BEND THE LIGHT</string>
+    <string name="loading">LOADING</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_stage">NEXT STAGE</string>
+    <string name="menu">MENU</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="settings">SETTINGS</string>
+    <string name="levels">LEVELS</string>
+    <string name="collection">COLLECTION</string>
+    <string name="missions">MISSIONS</string>
+    <string name="drop">DROP</string>
+    <string name="resume">RESUME</string>
+    <string name="claim">CLAIM</string>
+    <string name="claimed">CLAIMED</string>
+    <string name="equip">EQUIP</string>
+    <string name="equipped">EQUIPPED</string>
+    <string name="next">NEXT</string>
+    <string name="back">BACK</string>
+    <string name="reset">RESET</string>
+    <string name="cancel">CANCEL</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+
+    <string name="menu_subtitle">SPECTRUM DISTRICT %1$d</string>
+    <string name="menu_hint">TAP THE FIELD TO PLACE A GRAVITY WELL</string>
+    <string name="hint_place_well">TAP THE FIELD TO PLACE A GRAVITY WELL</string>
+    <string name="hint_drop">TAP DROP TO RELEASE THE ORB</string>
+    <string name="hint_no_wells">NO WELLS LEFT - DROP THE ORB</string>
+
+    <string name="stage_progress">STAGE %1$d OF %2$d</string>
+    <string name="stage_label">STAGE %1$d</string>
+    <string name="best_chain">BEST CHAIN x%1$d</string>
+    <string name="chain_value">x%1$d</string>
+    <string name="cleared_of">%1$d / %2$d CLEARED</string>
+    <string name="shards_of">%1$d / %2$d SHARDS</string>
+    <string name="missions_ready">%1$d READY</string>
+    <string name="progress_fraction">%1$d / %2$d</string>
+
+    <string name="label_best_score">BEST SCORE</string>
+    <string name="label_prism_tokens">PRISM TOKENS</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_chain">CHAIN</string>
+    <string name="label_wells">WELLS</string>
+    <string name="label_tokens">TOKENS</string>
+    <string name="label_best_chain">BEST CHAIN</string>
+    <string name="label_integrity">INTEGRITY</string>
+
+    <string name="attract">ATTRACT</string>
+    <string name="repel">REPEL</string>
+
+    <string name="result_sealed">SPECTRUM SEALED</string>
+    <string name="result_fractured">PRISM FRACTURED</string>
+    <string name="result_sealed_sub">STAGE %1$d CLEARED IN %2$s</string>
+    <string name="result_fractured_sub">THE ORB MISSED THE SEQUENCE</string>
+    <string name="shard_reward_title">LIGHT SHARD UNLOCKED</string>
+    <string name="shard_reward_hint">VIEW IT IN COLLECTION</string>
+    <string name="stars_earned">%1$d OF 3 STARS</string>
+
+    <string name="pause_title">LIGHT HELD</string>
+    <string name="pause_body">THE BEAM IS PAUSED</string>
+    <string name="reset_title">ERASE ALL LIGHT</string>
+    <string name="reset_body">ALL STAGES, SHARDS, MISSIONS AND TOKENS WILL BE CLEARED</string>
+
+    <string name="level_map_title">LEVEL MAP</string>
+    <string name="locked_gate">CLEAR STAGE %1$d TO OPEN THIS GATE</string>
+    <string name="district_1">REFRACTION</string>
+    <string name="district_2">DIFFUSION</string>
+    <string name="district_3">INTERFERENCE</string>
+    <string name="district_4">SINGULARITY</string>
+
+    <string name="tutorial_step_1_title">READ THE STRIP</string>
+    <string name="tutorial_step_1_body">The strip above the board names the receiver the light is asked for next. Fill them in order.</string>
+    <string name="tutorial_step_2_title">PLACE A GRAVITY WELL</string>
+    <string name="tutorial_step_2_body">Press the field to set a well. ATTRACT pulls the orb in, REPEL pushes it away.</string>
+    <string name="tutorial_step_3_title">DROP THE ORB</string>
+    <string name="tutorial_step_3_body">Release the orb and watch it refract through the pegs and curve around your wells.</string>
+    <string name="tutorial_step_4_title">KEEP THE CHAIN</string>
+    <string name="tutorial_step_4_body">Correct catches in order raise the chain multiplier and refund one well charge.</string>
+    <string name="tutorial_step_counter">STEP %1$d OF %2$d</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_empty">NO SHARDS YET - CLEAR A STAGE TO CATCH YOUR FIRST ONE</string>
+    <string name="unlock_condition">CLEAR STAGE %1$d</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="missions_empty">ALL MISSIONS CLEARED - NEW SET AFTER THE NEXT DISTRICT</string>
+    <string name="reward_tokens">+%1$d TOKENS</string>
+    <string name="reward_shard">+1 SHARD</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_polarity">DEFAULT POLARITY</string>
+    <string name="setting_polarity_caption">The polarity every stage starts with</string>
+    <string name="setting_preview">REFRACTION PREVIEW</string>
+    <string name="setting_preview_caption">Show the predicted arc while a well is positioned</string>
+    <string name="setting_speed">ORB SPEED</string>
+    <string name="setting_speed_caption">CALM slows the flight so the path is easier to read</string>
+    <string name="setting_markers">COLOUR MARKERS</string>
+    <string name="setting_markers_caption">Add a shape glyph to every receiver and chip</string>
+    <string name="speed_calm">CALM</string>
+    <string name="speed_standard">STANDARD</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="mission_1_title">ORDERED LIGHT</string>
+    <string name="mission_1_body">Fill 4 receivers in order without a fracture</string>
+    <string name="mission_2_title">LONG CHAIN</string>
+    <string name="mission_2_body">Reach a chain of x6</string>
+    <string name="mission_3_title">PURE REPULSION</string>
+    <string name="mission_3_body">Clear a stage using only REPEL wells</string>
+    <string name="mission_4_title">TWENTY TRUE DROPS</string>
+    <string name="mission_4_body">Catch 20 orbs in the correct receiver</string>
+    <string name="mission_5_title">UNTOUCHED FIELD</string>
+    <string name="mission_5_body">Clear stage 6 with every well charge left</string>
+    <string name="mission_6_title">PRISM VAULT</string>
+    <string name="mission_6_body">Bank 1000 Prism Tokens</string>
+
+    <string name="shard_1">CYAN FACET</string>
+    <string name="shard_2">MAGENTA CORE</string>
+    <string name="shard_3">LIME PRISM</string>
+    <string name="shard_4">AMBER PRISM</string>
+    <string name="shard_5">VIOLET EDGE</string>
+    <string name="shard_6">HALO SPLINTER</string>
+    <string name="shard_7">DRIFT GLASS</string>
+    <string name="shard_8">ECHO FACET</string>
+    <string name="shard_9">NOVA CORE</string>
+    <string name="shard_10">DEEP REFRACTOR</string>
+    <string name="shard_11">SPECTRE SHARD</string>
+    <string name="shard_12">SINGULARITY SEED</string>
+
+    <string name="shard_lore_1">Cut from the first beam that ever cleared the funnel.</string>
+    <string name="shard_lore_2">It hums when a chain survives a whole district.</string>
+    <string name="shard_lore_3">Grown inside a peg that was struck ten thousand times.</string>
+    <string name="shard_lore_4">Warm to the touch, it counts tokens before you do.</string>
+    <string name="shard_lore_5">The edge where violet light folds back on itself.</string>
+    <string name="shard_lore_6">A ring of frozen glare left by a perfect drop.</string>
+    <string name="shard_lore_7">Glass that drifted free of the chamber and came back.</string>
+    <string name="shard_lore_8">It repeats the last colour it was asked for.</string>
+    <string name="shard_lore_9">A collapsed core that still remembers its own light.</string>
+    <string name="shard_lore_10">It bends wide fields around anything that falls.</string>
+    <string name="shard_lore_11">Seen only in the corner of a fractured prism.</string>
+    <string name="shard_lore_12">The seed every district was refracted out of.</string>
+
+    <string name="bonus_extra_charge">PLUS ONE STARTING WELL CHARGE</string>
+    <string name="bonus_token_boost">PLUS TEN PERCENT TOKEN PAYOUT</string>
+    <string name="bonus_wide_field">WIDER GRAVITY WELL RADIUS</string>
+
+    <string name="spectrum_cyan">CYAN</string>
+    <string name="spectrum_magenta">MAGENTA</string>
+    <string name="spectrum_lime">LIME</string>
+    <string name="spectrum_amber">AMBER</string>
+    <string name="spectrum_violet">VIOLET</string>
+
+    <string name="cd_logo">Prism Bounce emblem</string>
+    <string name="cd_orb">Light orb</string>
+    <string name="cd_back">Back to menu</string>
+    <string name="cd_pause">Pause the stage</string>
+    <string name="cd_shard">Light shard</string>
+    <string name="cd_receiver">Receiver chalice</string>
+    <string name="cd_well">Gravity well</string>
+
+    <string name="sd_next_receiver">Next receiver %1$s, %2$d of %3$d filled</string>
+    <string name="sd_polarity">Polarity %1$s</string>
+    <string name="sd_drop_ready">Ready to drop</string>
+    <string name="sd_drop_busy">Orb in flight</string>
+    <string name="sd_locked">Locked</string>
+    <string name="sd_cleared">Cleared</string>
+    <string name="sd_current">Current stage</string>
+</resources>
